@@ -132,24 +132,32 @@ $(function(){
 			}
 
 			var wheelLocked = false;
+			var wheelDeltaBuffer = 0;
+			var wheelThreshold = 24;
 			carousel.dataset.wheelBound = 'true';
 			carousel.addEventListener('wheel', function(event) {
 				var delta = Math.abs(event.deltaX) > Math.abs(event.deltaY) ? event.deltaX : event.deltaY;
 
-				if (Math.abs(delta) < 1) {
+				if (!delta) {
 					return;
 				}
 
 				event.preventDefault();
+				wheelDeltaBuffer += delta;
 
 				if (wheelLocked) {
 					return;
 				}
 
+				if (Math.abs(wheelDeltaBuffer) < wheelThreshold) {
+					return;
+				}
+
 				wheelLocked = true;
+				wheelDeltaBuffer = 0;
 				setTimeout(function() {
 					wheelLocked = false;
-				}, 250);
+				}, 300);
 
 				$(carousel).trigger(delta > 0 ? 'next.owl.carousel' : 'prev.owl.carousel');
 			}, { passive: false });
