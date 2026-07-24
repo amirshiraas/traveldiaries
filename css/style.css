@@ -1283,6 +1283,18 @@ h1, .h1, h2, .h2, h3, .h3, h4, .h4 {
   opacity: 1;
   visibility: visible; }
 
+.owl-3-slider,
+.owl-3-slider .owl-stage-outer,
+.owl-3-slider .owl-stage,
+.owl-3-slider .item {
+  touch-action: auto;
+  overscroll-behavior-x: contain; }
+
+.owl-3-slider .item img {
+  -webkit-user-drag: none;
+  user-select: none;
+  pointer-events: none; }
+
 .title-with-bg {
   font-size: 50px;
   color: #ffffff;
