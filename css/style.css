@@ -1,3 +1,9 @@
+html {
+  scroll-behavior: smooth; }
+
+[id] {
+  scroll-margin-top: 120px; }
+
 body {
   font-family: "Inter", sans-serif;
   line-height: 1.5;
@@ -339,6 +345,75 @@ h1, .h1, h2, .h2, h3, .h3, h4, .h4 {
 .contact-item {
   padding: 18px 20px; }
 
+.contact-phone-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-bottom: 0; }
+
+.contact-phone-list a {
+  color: #1f2937;
+  font-weight: 600; }
+
+.contact-phone-list span {
+  color: #94a3b8; }
+
+.contact-social-links {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 0; }
+
+.contact-social-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: #f8fafc;
+  color: #1f2937;
+  border: 1px solid rgba(15, 23, 42, 0.06); }
+
+.contact-social-link:hover {
+  background: #eef9f1;
+  color: #006837; }
+
+.contact-social-icon {
+  width: 30px;
+  height: 30px;
+  flex: 0 0 30px;
+  border-radius: 50%;
+  background: #00A651;
+  display: inline-block;
+  position: relative;
+  color: #ffffff;
+  -webkit-box-shadow: 0 8px 18px -6px rgba(0, 104, 55, 0.35);
+  box-shadow: 0 8px 18px -6px rgba(0, 104, 55, 0.35); }
+
+.contact-social-icon span {
+  font-size: 16px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%); }
+
+.contact-social-icon svg {
+  width: 14px;
+  height: 14px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  fill: currentColor;
+  -webkit-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%); }
+
+.contact-social-handle {
+  font-weight: 600;
+  word-break: break-word; }
+
 .contact-label {
   display: block;
   margin-bottom: 6px;
@@ -354,7 +429,8 @@ h1, .h1, h2, .h2, h3, .h3, h4, .h4 {
   background: #f8fafc; }
 
 .contact-panel textarea.form-control {
-  height: auto; }
+  height: auto;
+  min-height: 200px; }
 
 .contact-panel .btn {
   min-width: 180px; }

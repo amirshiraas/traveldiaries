@@ -97,6 +97,10 @@ $(function(){
 			autoHeight: false,
 			margin: 10,
 			autoplay: true,
+			mouseDrag: true,
+			touchDrag: true,
+			pullDrag: true,
+			freeDrag: true,
 			smartSpeed: 700,
 			items: 1,
 			nav: true,
@@ -119,6 +123,36 @@ $(function(){
 					items:3
 				}
 			}
+		};
+
+		var bindPackageWheelScroll = function() {
+			var carousel = document.querySelector('.owl-3-slider');
+			if (!carousel || carousel.dataset.wheelBound === 'true') {
+				return;
+			}
+
+			var wheelLocked = false;
+			carousel.dataset.wheelBound = 'true';
+			carousel.addEventListener('wheel', function(event) {
+				var delta = Math.abs(event.deltaX) > Math.abs(event.deltaY) ? event.deltaX : event.deltaY;
+
+				if (Math.abs(delta) < 1) {
+					return;
+				}
+
+				event.preventDefault();
+
+				if (wheelLocked) {
+					return;
+				}
+
+				wheelLocked = true;
+				setTimeout(function() {
+					wheelLocked = false;
+				}, 250);
+
+				$(carousel).trigger(delta > 0 ? 'next.owl.carousel' : 'prev.owl.carousel');
+			}, { passive: false });
 		};
 
 		var tourPackageBase = 'images/TourPackages';
@@ -256,6 +290,7 @@ $(function(){
 		};
 
 		if ( $('.owl-3-slider').length > 0 ) {
+			bindPackageWheelScroll();
 			tourPackageFilters();
 		}
 		if ( $('.owl-4-slider').length > 0 ) {
