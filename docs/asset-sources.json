@@ -1,0 +1,777 @@
+{
+  "images": [
+    {
+      "file": "assets/images/sri-lanka/sigiriya-rock-fortress",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/13391116/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/sri-lanka/sigiriya-ancient-stairway",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/12142143/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1536x1920"
+    },
+    {
+      "file": "assets/images/sri-lanka/pidurangala-rock-aerial",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/34218667/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1080"
+    },
+    {
+      "file": "assets/images/sri-lanka/nine-arch-bridge-ella",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/12147639/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1305"
+    },
+    {
+      "file": "assets/images/sri-lanka/nine-arch-bridge-aerial",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/34218650/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1080"
+    },
+    {
+      "file": "assets/images/sri-lanka/nine-arch-bridge-train-mist",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/2403209/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/sri-lanka/hill-country-railway",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/1658967/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1536x1920"
+    },
+    {
+      "file": "assets/images/sri-lanka/hill-country-train-journey",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/3233935/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/sri-lanka/train-through-forest",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/29175909/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1277x1920"
+    },
+    {
+      "file": "assets/images/sri-lanka/sri-lanka-railway-carriage",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/16033694/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x960"
+    },
+    {
+      "file": "assets/images/sri-lanka/tea-plantation-hills",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/39298502/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1212"
+    },
+    {
+      "file": "assets/images/sri-lanka/tea-plucker-nuwara-eliya",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/16166132/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1080"
+    },
+    {
+      "file": "assets/images/sri-lanka/horton-plains-misty-sunrise",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/4403908/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/sri-lanka/horton-plains-trail",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/4403894/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/sri-lanka/horton-plains-sambar-deer",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/6031391/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1280x1920"
+    },
+    {
+      "file": "assets/images/sri-lanka/misty-mountain-valley",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/30945061/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1280x1920"
+    },
+    {
+      "file": "assets/images/sri-lanka/hill-country-dawn",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/2582546/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1281"
+    },
+    {
+      "file": "assets/images/sri-lanka/temple-of-the-tooth-kandy",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/40442090/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1280x1920"
+    },
+    {
+      "file": "assets/images/sri-lanka/kandy-lake-pavilion",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/39838954/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1280x1920"
+    },
+    {
+      "file": "assets/images/sri-lanka/temple-by-the-stream",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/14041994/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1280x1920"
+    },
+    {
+      "file": "assets/images/sri-lanka/ruwanwelisaya-anuradhapura",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/10638034/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/sri-lanka/gal-vihara-polonnaruwa",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/13764965/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/sri-lanka/dambulla-bodhi-shrine",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/32547974/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/sri-lanka/lotus-tower-colombo",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/31367275/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1383x1920"
+    },
+    {
+      "file": "assets/images/sri-lanka/st-clairs-falls-talawakelle",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/29020200/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1378x1920"
+    },
+    {
+      "file": "assets/images/sri-lanka/hill-country-waterfall",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/57650/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/sri-lanka/galle-fort-lighthouse",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/13888495/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1280x1920"
+    },
+    {
+      "file": "assets/images/sri-lanka/galle-fort-clock-tower",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/31032908/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1280x1920"
+    },
+    {
+      "file": "assets/images/sri-lanka/dondra-head-lighthouse",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/5088808/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1081x1920"
+    },
+    {
+      "file": "assets/images/beaches/mirissa-coconut-tree-hill",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/1078982/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1536x1920"
+    },
+    {
+      "file": "assets/images/beaches/mirissa-palm-beach",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/11496553/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1280x1920"
+    },
+    {
+      "file": "assets/images/beaches/coconut-palms-coast",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/1005417/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1536x1920"
+    },
+    {
+      "file": "assets/images/beaches/unawatuna-bay",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/30992808/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1440x1920"
+    },
+    {
+      "file": "assets/images/beaches/east-coast-fishing-boats-aerial",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/1998439/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1440"
+    },
+    {
+      "file": "assets/images/beaches/jaffna-fishing-boats-sunset",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/34011153/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/beaches/weligama-stilt-fishermen",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/5042817/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/beaches/weligama-surfer-sunset",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/16354183/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/beaches/surfer-riding-wave",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/41534377/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1080"
+    },
+    {
+      "file": "assets/images/beaches/tropical-lagoon",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/319892/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1278"
+    },
+    {
+      "file": "assets/images/beaches/beach-sunset-freedom",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/320007/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1278"
+    },
+    {
+      "file": "assets/images/beaches/golden-beach-coast",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/4630730/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/wildlife/sri-lankan-leopard",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/10607669/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/wildlife/elephants-on-safari-track",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/321526/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1278"
+    },
+    {
+      "file": "assets/images/wildlife/elephant-family",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/7973780/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1278"
+    },
+    {
+      "file": "assets/images/wildlife/elephants-grassland",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/14803686/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1080"
+    },
+    {
+      "file": "assets/images/wildlife/elephants-bathing-river",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/23881712/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/wildlife/blue-whale-tail-sri-lanka",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/7868018/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1440"
+    },
+    {
+      "file": "assets/images/wildlife/blue-whale-underwater",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/4781925/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1272"
+    },
+    {
+      "file": "assets/images/wildlife/scuba-diver-coral-reef",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/10519044/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x852"
+    },
+    {
+      "file": "assets/images/wildlife/scuba-divers-reef",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/12219092/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1080x1920"
+    },
+    {
+      "file": "assets/images/culture/kandyan-traditional-attire",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/17216589/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1280x1920"
+    },
+    {
+      "file": "assets/images/culture/sri-lankan-breakfast-banana-leaf",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/14132109/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1547x1920"
+    },
+    {
+      "file": "assets/images/culture/sri-lankan-roti-and-curry",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/8000025/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1536x1920"
+    },
+    {
+      "file": "assets/images/culture/fresh-roti",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/5434693/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1280x1920"
+    },
+    {
+      "file": "assets/images/culture/tropical-fruit-stall",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/709567/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1280x1920"
+    },
+    {
+      "file": "assets/images/culture/fruit-market-stand",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/36990321/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1815"
+    },
+    {
+      "file": "assets/images/hotels/beachfront-pool-palms",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/34359836/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1446x1920"
+    },
+    {
+      "file": "assets/images/hotels/resort-pool-sunset",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/24807133/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/hotels/luxury-hotel-bedroom",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/36767624/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1080x1920"
+    },
+    {
+      "file": "assets/images/hotels/hotel-suite",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/36916382/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1080x1920"
+    },
+    {
+      "file": "assets/images/destinations/maldives-island-resort",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/28843924/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1272"
+    },
+    {
+      "file": "assets/images/destinations/maldives-water-villa",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/9482140/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/destinations/maldives-overwater-villas",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/40485022/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1283x1920"
+    },
+    {
+      "file": "assets/images/destinations/maldives-villa-aerial",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/30037429/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1279"
+    },
+    {
+      "file": "assets/images/destinations/dubai-skyline",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/17865557/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1098"
+    },
+    {
+      "file": "assets/images/destinations/dubai-burj-khalifa-skyline",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/34218532/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/destinations/dubai-downtown",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/1537493/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1313x1920"
+    },
+    {
+      "file": "assets/images/destinations/singapore-marina-bay-sands",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/1907050/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/destinations/singapore-supertrees",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/3881761/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1285"
+    },
+    {
+      "file": "assets/images/destinations/singapore-skyline-twilight",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/28539711/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1484x1920"
+    },
+    {
+      "file": "assets/images/destinations/kuala-lumpur-night",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/9133095/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/destinations/petronas-towers",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/1324500/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/destinations/petronas-towers-fountain",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/462671/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1206"
+    },
+    {
+      "file": "assets/images/destinations/phi-phi-lagoon",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/36687419/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1440x1920"
+    },
+    {
+      "file": "assets/images/destinations/phi-phi-longtail",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/39240185/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1440x1920"
+    },
+    {
+      "file": "assets/images/destinations/thai-longtail-boat",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/37833647/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1078"
+    },
+    {
+      "file": "assets/images/destinations/railay-beach-krabi",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/4024726/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1536x1920"
+    },
+    {
+      "file": "assets/images/destinations/krabi-longtail-boats",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/36007694/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1080"
+    },
+    {
+      "file": "assets/images/destinations/halong-bay-cruise",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/6348785/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1440"
+    },
+    {
+      "file": "assets/images/destinations/halong-bay-aerial",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/6871874/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1440"
+    },
+    {
+      "file": "assets/images/destinations/wat-arun-detail",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/12681184/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1413x1920"
+    },
+    {
+      "file": "assets/images/destinations/wat-arun-sunset",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/30073413/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1419"
+    },
+    {
+      "file": "assets/images/destinations/bangkok-riverside-temple",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/28969271/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1275"
+    },
+    {
+      "file": "assets/images/destinations/baku-aerial",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/7805616/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1146"
+    },
+    {
+      "file": "assets/images/destinations/baku-old-city-flame-towers",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/15236595/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1272x1920"
+    },
+    {
+      "file": "assets/images/destinations/golden-bridge-ba-na-hills",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/32064653/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1280x1920"
+    },
+    {
+      "file": "assets/images/destinations/golden-bridge-mist",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/29195704/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1440x1920"
+    },
+    {
+      "file": "assets/images/destinations/great-wall-of-china",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/2412603/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1280x1920"
+    },
+    {
+      "file": "assets/images/destinations/great-wall-mountains",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/28910661/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/destinations/eiffel-tower-paris",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/739407/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/destinations/paris-seine",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/30662605/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1441"
+    },
+    {
+      "file": "assets/images/destinations/phu-quoc-beach",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/746756/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1238"
+    },
+    {
+      "file": "assets/images/destinations/tropical-island-aerial",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/7864977/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1536x1920"
+    },
+    {
+      "file": "assets/images/destinations/bali-rice-terraces",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/34136177/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1081"
+    },
+    {
+      "file": "assets/images/destinations/bali-terraces-aerial",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/35783264/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1440"
+    },
+    {
+      "file": "assets/images/services/flight-above-clouds",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/41372742/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1440x1920"
+    },
+    {
+      "file": "assets/images/services/flight-sunset",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/91217/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1282"
+    },
+    {
+      "file": "assets/images/services/travel-documents",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/32642485/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/services/passport-and-tickets",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/7310015/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/services/corporate-travellers",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/4173205/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/services/airport-terminal",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/33598030/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/services/white-water-rafting",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/19442194/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1920x1280"
+    },
+    {
+      "file": "assets/images/services/river-rafting",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/25037184/",
+      "license": "Pexels License (free for commercial use, no attribution required)",
+      "size": "1446x1920"
+    }
+  ],
+  "videos": [
+    {
+      "file": "assets/videos/hero/hero-island-journey (edited montage)",
+      "source": "Coverr",
+      "sourceUrls": [
+        "https://coverr.co/videos/relaxing-tropical-beach-vollwpo2hf",
+        "https://coverr.co/videos/indian-tea-plantations-eiz9qsduom",
+        "https://coverr.co/videos/waterfall-in-a-rainforest-qyive2hmwg",
+        "https://coverr.co/videos/tropical-coastline-gxlv21rxzl",
+        "https://coverr.co/videos/palm-trees-at-twilight-va06xduswq"
+      ],
+      "license": "Coverr License (free for commercial use, no attribution required)"
+    },
+    {
+      "file": "assets/videos/sri-lanka/tea-country",
+      "source": "Coverr",
+      "sourceUrls": [
+        "https://coverr.co/videos/indian-tea-plantation-field-b3xoxoobkk"
+      ],
+      "license": "Coverr License (free for commercial use, no attribution required)"
+    },
+    {
+      "file": "assets/videos/destinations/coastline",
+      "source": "Coverr",
+      "sourceUrls": [
+        "https://coverr.co/videos/palm-tree-beach-b46iqmwizn"
+      ],
+      "license": "Coverr License (free for commercial use, no attribution required)"
+    }
+  ],
+  "fonts": [
+    {
+      "name": "Cormorant Garamond",
+      "license": "SIL Open Font License 1.1",
+      "source": "https://fonts.google.com/specimen/Cormorant+Garamond"
+    },
+    {
+      "name": "Manrope",
+      "license": "SIL Open Font License 1.1",
+      "source": "https://fonts.google.com/specimen/Manrope"
+    }
+  ],
+  "map": {
+    "source": "Natural Earth 1:10m admin-0 countries via world-atlas",
+    "url": "https://www.naturalearthdata.com/",
+    "license": "Public domain"
+  },
+  "companyAssets": [
+    "assets/images/brand/* (Travel Diaries logo)",
+    "assets/images/travellers/* (client trip photos supplied by Travel Diaries)",
+    "assets/docs/*.pdf (Travel Diaries visa checklists)"
+  ]
+}
