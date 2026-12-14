@@ -21,7 +21,7 @@ Taken from the previous traveldiaries.lk website (`index.html` on `main`) and fr
 Guidance followed: no invented statistics, heights, prices, reviews or travellers. Where a fact could not be confirmed it was removed (for example a height for Sigiriya and a count of national parks).
 
 ## Items to confirm with Travel Diaries
-- WhatsApp number (`data/site.js` → `whatsapp`) — currently +94 777 666 800.
+- WhatsApp number (`data/site.js` → `whatsapp`) — +94 72 266 6800 (confirmed by the client).
 - Extra numbers on the newest posters (+94 777 377 754, +94 117 960 560) and the address wording "Kohuwala, Dehiwala" — not yet added.
 - Visa details for Saudi Arabia, Oman, Singapore and Vietnam (shown as "Details coming soon").
 - Processing times and validity for each visa (shown as "Awaiting confirmation").

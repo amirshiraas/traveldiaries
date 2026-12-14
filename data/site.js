@@ -24,10 +24,8 @@ TD.site = {
     { label: "+94 777 900 003", tel: "+94777900003" }
   ],
 
-  /* WhatsApp number in international format, digits only.
-     ⚠ PLEASE CONFIRM: the old website had no WhatsApp link configured.
-     +94 777 666 800 is used here because it is the "Book now" number on the latest package posters. */
-  whatsapp: "94777666800",
+  /* WhatsApp number in international format, digits only (+94 72 266 6800, confirmed by the client). */
+  whatsapp: "94722666800",
 
   social: [
     { name: "Instagram", handle: "@traveldiaries.sl_", url: "https://www.instagram.com/traveldiaries.sl_/", icon: "instagram" },
