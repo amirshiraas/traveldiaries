@@ -516,6 +516,28 @@
     TD.observe();
     initParallax();
     initVideos();
-    requestAnimationFrame(function () { doc.documentElement.classList.add("is-loaded"); });
+    runIntro(function () { doc.documentElement.classList.add("is-loaded"); });
   });
+
+  /* ------------------------------------------------------------ intro loader
+     Shown once per tab session. Stays at least MIN ms so the logo animation can finish,
+     leaves as soon as the page has loaded after that, and never waits longer than MAX ms. */
+  function runIntro(done) {
+    var root = doc.documentElement, el = doc.querySelector(".intro");
+    if (!root.classList.contains("td-intro") || !el) { requestAnimationFrame(done); return; }
+    var MIN = 2500, MAX = 6000, t0 = Date.now(), finished = false;
+    try { sessionStorage.setItem("td-intro", "1"); } catch (e) { /* private mode: intro may replay */ }
+    function finish() {
+      if (finished) return; finished = true;
+      root.classList.add("intro-done");
+      setTimeout(function () {
+        root.classList.add("intro-out");
+        setTimeout(done, 450); // hero text starts rising as the curtain lifts
+        setTimeout(function () { root.classList.remove("td-intro", "intro-done", "intro-out"); el.remove(); }, 1400);
+      }, 320);
+    }
+    function whenLoaded() { setTimeout(finish, Math.max(0, MIN - (Date.now() - t0))); }
+    if (doc.readyState === "complete") whenLoaded(); else window.addEventListener("load", whenLoaded);
+    setTimeout(finish, MAX);
+  }
 })();
