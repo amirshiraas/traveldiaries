@@ -332,8 +332,10 @@
     function start(v) {
       if (v.dataset.started) return;
       v.dataset.started = "1";
-      var mobile = window.matchMedia("(max-width: 760px)").matches;
-      if (mobile && v.dataset.mobile) {
+      // Portrait phone screens get a portrait-cropped encode so the visible area stays sharp.
+      var box = v.getBoundingClientRect();
+      var portrait = window.matchMedia("(max-width: 900px)").matches && box.height > box.width;
+      if (portrait && v.dataset.mobile) {
         v.insertAdjacentHTML("beforeend", '<source src="' + v.dataset.mobile + '" type="video/mp4">');
       } else {
         if (v.dataset.webm) v.insertAdjacentHTML("beforeend", '<source src="' + v.dataset.webm + '" type="video/webm">');
