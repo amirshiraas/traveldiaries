@@ -7,7 +7,7 @@
   var val = function (v) { return v ? TD.esc(v) : TBC; };
   if (set.lastReviewed) $("visa-reviewed").textContent = "Information last reviewed " + TD.fmtDate(set.lastReviewed) + ".";
 
-  $("visa-grid").innerHTML = list.map(function (v) {
+  function card(v) {
     var head = '<div class="visa-card__head">' + TD.img(v.image, "", { sizes: "(max-width: 900px) 100vw, 50vw" }) +
       '<div class="visa-card__title"><div><small>' + TD.esc(v.region || "") + "</small><h3>" + TD.esc(v.country) + "</h3></div>" +
       (v.status === "available" ? '<span class="status-pill">' + TD.icon("check") + " We can assist</span>" : '<span class="status-pill status-pill--pending">Details coming soon</span>') + "</div></div>";
@@ -30,7 +30,12 @@
     return '<article class="visa-card reveal" id="visa-' + v.code + '">' + head + '<div class="visa-card__body"><div class="visa-options">' + opts + "</div>" +
       det("Required documents", docs) + det("Application procedure", proc) + (cond ? det("Conditions & notes", cond) : "") +
       '<div class="visa-card__actions"><a class="btn btn--sm" href="?visa=' + encodeURIComponent(v.country) + '#visa-form">Enquire about a ' + TD.esc(v.country) + " visa</a>" + dl + "</div></div></article>";
-  }).join("");
+  }
+  var ready = list.filter(function (v) { return v.status === "available"; });
+  var pending = list.filter(function (v) { return v.status !== "available"; });
+  $("visa-grid").innerHTML = ready.map(card).join("");
+  $("visa-pending").innerHTML = pending.map(card).join("");
+  $("visa-pending-wrap").hidden = !pending.length;
 
   var sel = $("vf-country");
   sel.insertAdjacentHTML("beforeend", list.map(function (v) { return "<option>" + TD.esc(v.country) + "</option>"; }).join("") + "<option>Other country</option>");

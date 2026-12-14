@@ -40,7 +40,7 @@
 <section class="section">
   <div class="container split">
     <div class="split-media reveal">
-      <div class="img-cover ratio-4x5"><img src="assets/images/travellers/europe-journey-01.webp" alt="A Travel Diaries traveller on a journey in Switzerland" loading="lazy" width="880" height="1100"></div>
+      <div class="img-cover ratio-4x5"><img src="assets/images/sri-lanka/tea-plucker-nuwara-eliya-md.webp" srcset="assets/images/sri-lanka/tea-plucker-nuwara-eliya-md.webp 820w, assets/images/sri-lanka/tea-plucker-nuwara-eliya-lg.webp 1920w" sizes="(max-width: 860px) 100vw, 45vw" alt="Tea plucker in the hills near Nuwara Eliya" loading="lazy" width="820" height="1025"></div>
       <div class="split-media__accent img-cover ratio-1"><img src="assets/images/brand/travel-diaries-logo-full.jpg" alt="Travel Diaries Pvt Ltd logo" loading="lazy" width="1200" height="928" style="object-fit:contain;background:#fff"></div>
     </div>
     <div class="reveal">
@@ -72,12 +72,6 @@
   </div>
 </section>
 
-<section class="section section--sand">
-  <div class="container">
-    <div class="section-head"><div class="reveal"><p class="eyebrow">Traveller Moments</p><h2 class="h2">Journeys our travellers have taken</h2></div></div>
-    <div class="moments reveal" id="about-moments"></div>
-  </div>
-</section>
 
 <section class="cta-band section">
   <div class="cta-band__media" data-parallax="0.1"><img src="assets/images/sri-lanka/misty-mountain-valley-lg.webp" alt="" loading="lazy" width="1920" height="1280"></div>
@@ -91,8 +85,6 @@
 document.addEventListener("DOMContentLoaded", function () {
   var TD = window.TD;
   document.getElementById("about-values").innerHTML = TD.site.values.map(function (v, i) { return '<div class="value reveal" style="--delay:' + i * 0.12 + 's"><div class="value__icon">' + TD.icon(v.icon) + "</div><h3>" + TD.esc(v.title) + "</h3><p>" + TD.esc(v.text) + "</p></div>"; }).join("");
-  var m = []; for (var i = 4; i <= 12; i++) m.push('<figure><img src="assets/images/travellers/europe-journey-' + (i < 10 ? "0" : "") + i + '.webp" alt="Travel Diaries travellers on a journey in Europe" loading="lazy" width="880" height="1100"></figure>');
-  document.getElementById("about-moments").innerHTML = m.join("");
   TD.observe();
 }, { once: true });
 </script>

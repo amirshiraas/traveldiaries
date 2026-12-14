@@ -39,11 +39,6 @@
     return '<div class="value reveal" style="--delay:' + i * 0.12 + 's"><div class="value__icon">' + TD.icon(v.icon) + "</div><h3>" + TD.esc(v.title) + "</h3><p>" + TD.esc(v.text) + "</p></div>";
   }).join("");
 
-  // Traveller moments (anonymous, no names or quotes)
-  var m = [];
-  for (var i = 1; i <= 9; i++) m.push('<figure><img src="assets/images/travellers/europe-journey-' + (i < 10 ? "0" : "") + i + '.webp" alt="Travel Diaries travellers on a journey in Europe" loading="lazy" width="880" height="1100"></figure>');
-  $("home-moments").innerHTML = m.join("");
-
   // Journal
   $("home-journal").innerHTML = (TD.articles || []).slice(0, 3).map(TD.postCard || function () { return ""; }).join("");
 })();
