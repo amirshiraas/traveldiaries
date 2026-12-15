@@ -149,7 +149,7 @@
 
   /* ------------------------------------------------------------ header / footer */
   var NAV = [
-    { href: "index.html", label: "Home", key: "home" },
+    { href: "home", label: "Home", key: "home" },
     { href: "destinations.html", label: "Destinations", key: "destinations" },
     { href: "packages.html", label: "Tour Packages", key: "packages" },
     { href: "visa.html", label: "Visa Assistance", key: "visa" },
@@ -161,7 +161,7 @@
   var navKey = doc.body.getAttribute("data-nav") || page;
 
   function brand(light) {
-    return '<a class="brand" href="index.html" aria-label="Travel Diaries — home">' +
+    return '<a class="brand" href="home" aria-label="Travel Diaries — home">' +
       '<img class="brand-light" src="assets/images/brand/td-mark-ivory.png" alt="" width="46" height="46">' +
       (light ? "" : '<img class="brand-dark" src="assets/images/brand/td-mark-green.png" alt="" width="46" height="46">') +
       '<span class="brand__text"><span class="brand__name">Travel Diaries</span><span class="brand__sub">Pvt Ltd · Sri Lanka</span></span></a>';
