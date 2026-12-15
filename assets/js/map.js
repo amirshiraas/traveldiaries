@@ -150,7 +150,7 @@
 
       var cat = TD.byId(cats, state.cat);
       root.querySelector(".explorer__card").innerHTML = p
-        ? '<article class="place-card"><div class="img-cover">' + TD.img(p.image, p.imageAlt || p.name, { sizes: "(max-width: 960px) 100vw, 40vw" }) + "</div>" +
+        ? '<article class="place-card"><div class="img-cover">' + TD.img(p.image, p.imageAlt || p.name, { sizes: "(max-width: 960px) 100vw, 40vw" }).replace("<img ", p.focus ? '<img style="object-position:' + p.focus + '" ' : "<img ") + "</div>" +
           '<div class="place-card__body"><span class="place-card__region">' + TD.esc(cfg.regionOf(p)) + "</span><h3>" + TD.esc(p.name) + "</h3>" +
           '<div class="place-card__tags">' + p.categories.map(function (c) { return '<span class="badge">' + TD.esc(catName(c)) + "</span>"; }).join("") + "</div>" +
           "<p>" + TD.esc(p.summary) + "</p><ul>" + (p.highlights || []).slice(0, 4).map(function (h) { return "<li>" + TD.esc(h) + "</li>"; }).join("") + "</ul>" +
@@ -234,9 +234,9 @@
     function fitCard() {
       var box = root.querySelector(".explorer__card"), card = box.querySelector(".place-card");
       if (!card) return;
-      card.classList.remove("fit-1", "fit-2", "fit-3");
+      card.classList.remove("fit-1", "fit-2", "fit-3", "fit-4", "fit-5");
       if (getComputedStyle(box).overflow !== "hidden") return; // stacked phone layout: natural height
-      ["fit-1", "fit-2", "fit-3"].some(function (c) {
+      ["fit-1", "fit-2", "fit-3", "fit-4", "fit-5"].some(function (c) {
         if (card.scrollHeight <= card.clientHeight + 1) return true;
         card.classList.add(c);
         return false;
