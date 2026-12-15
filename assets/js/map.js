@@ -154,21 +154,96 @@
           '<div class="place-card__body"><span class="place-card__region">' + TD.esc(cfg.regionOf(p)) + "</span><h3>" + TD.esc(p.name) + "</h3>" +
           '<div class="place-card__tags">' + p.categories.map(function (c) { return '<span class="badge">' + TD.esc(catName(c)) + "</span>"; }).join("") + "</div>" +
           "<p>" + TD.esc(p.summary) + "</p><ul>" + (p.highlights || []).slice(0, 4).map(function (h) { return "<li>" + TD.esc(h) + "</li>"; }).join("") + "</ul>" +
-          '<div class="btn-row"><a class="btn btn--sm" href="destination?id=' + p.id + '">Explore ' + TD.esc(p.name) + " " + TD.icon("arrow") + "</a>" +
+          '<div class="btn-row"><a class="btn btn--sm" href="destination?id=' + p.id + '">Explore<span class="sr-only"> ' + TD.esc(p.name) + "</span> " + TD.icon("arrow") + "</a>" +
           '<a class="btn btn--ghost btn--sm" href="plan-your-trip?destination=' + encodeURIComponent(cfg.planName(p)) + '">Plan a visit</a></div></div></article>'
         : '<article class="place-card"><div class="img-cover">' + TD.img((cat || cats[0]).image, "", {}) + '</div><div class="place-card__body"><h3>' +
           TD.esc(cat ? cat.label : cfg.allLabel) + "</h3><p>" + TD.esc(cat ? cat.text : cfg.allText) + "</p></div></article>";
+      if (listKey !== (state.cat || "")) buildList(list, cat);
+      markActive();
+      fitCard();
+    }
+
+    /* ---- place strip: one row that drifts slowly sideways; pauses on hover, touch and keyboard focus ---- */
+    var listKey = null, strip = null, drift = { paused: 0, visible: true, x: 0 };
+    function buildList(list, cat) {
+      listKey = state.cat || "";
+      var btns = function (clone) {
+        return list.map(function (x) {
+          return '<button type="button" data-id="' + x.id + '"' + (clone ? ' class="is-clone" tabindex="-1" aria-hidden="true"' : "") + ">" + TD.esc(x.name) + "</button>";
+        }).join("");
+      };
       root.querySelector(".explorer__list").innerHTML =
         '<p class="explorer__list-head">' + TD.esc(cat ? cat.label : "All interests") + " · " + list.length + " " + (list.length === 1 ? "place" : "places") + "</p>" +
-        '<div class="place-list" role="group" aria-label="Places">' + list.map(function (x) {
-          return '<button type="button" data-id="' + x.id + '"' + (x.id === state.place ? ' class="is-active" aria-current="true"' : "") + ">" + TD.esc(x.name) + "</button>";
-        }).join("") + "</div>";
-      root.querySelectorAll(".place-list button").forEach(function (b) {
+        '<div class="place-list" role="group" aria-label="Places"><div class="place-list__track">' + btns(false) + "</div></div>";
+      strip = root.querySelector(".place-list");
+      var track = strip.firstChild;
+      strip.classList.remove("is-looping");
+      if (!reduceMotion && track.scrollWidth > strip.clientWidth + 4) { // long enough to drift: add a copy for a seamless loop
+        track.insertAdjacentHTML("beforeend", btns(true));
+        strip.classList.add("is-looping");
+      }
+      drift.x = 0; strip.scrollLeft = 0;
+      track.querySelectorAll("button").forEach(function (b) {
         b.addEventListener("click", function () { select(b.getAttribute("data-id"), false); });
         b.addEventListener("mouseenter", function () { showHover(b.getAttribute("data-id")); });
         b.addEventListener("mouseleave", hideHover);
       });
+      ["mouseenter", "focusin", "pointerdown", "wheel", "touchstart"].forEach(function (ev) { strip.addEventListener(ev, function () { pause(ev === "mouseenter" || ev === "focusin" ? Infinity : 4000); }, { passive: true }); });
+      strip.addEventListener("mouseleave", function () { pause(1200); });
+      strip.addEventListener("focusout", function () { pause(1200); });
+      strip.addEventListener("scroll", function () { if (Date.now() < drift.paused) drift.x = strip.scrollLeft; }, { passive: true });
     }
+    function pause(ms) { drift.paused = ms === Infinity ? Infinity : Date.now() + ms; }
+    function markActive() {
+      if (!strip) return;
+      var target = null, best = Infinity, focused = false;
+      strip.querySelectorAll("button").forEach(function (b) {
+        var on = b.getAttribute("data-id") === state.place;
+        b.classList.toggle("is-active", on);
+        if (!b.classList.contains("is-clone")) { if (on) b.setAttribute("aria-current", "true"); else b.removeAttribute("aria-current"); }
+        if (!on) return;
+        if (document.activeElement === b) focused = true;
+        // the strip loops, so glide to whichever copy of the name is nearest
+        var left = Math.max(0, b.offsetLeft - strip.clientWidth / 2 + b.offsetWidth / 2), d = Math.abs(left - strip.scrollLeft);
+        if (d < best) { best = d; target = left; }
+      });
+      if (target !== null && !focused) { // bring the selected name into view, then keep drifting from there
+        pause(4500);
+        drift.x = target;
+        strip.scrollTo({ left: target, behavior: reduceMotion ? "auto" : "smooth" });
+      }
+    }
+    var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!reduceMotion) {
+      if ("IntersectionObserver" in window) new IntersectionObserver(function (en) { drift.visible = en[0].isIntersecting; }).observe(root);
+      var last = 0;
+      (function tick(t) {
+        var dt = Math.min(64, t - (last || t)); last = t;
+        if (strip && strip.classList.contains("is-looping") && drift.visible && !document.hidden && Date.now() >= drift.paused) {
+          var half = strip.firstChild.scrollWidth / 2;
+          drift.x += dt * 0.028; // about 28px per second
+          if (drift.x >= half) drift.x -= half;
+          strip.scrollLeft = drift.x;
+        }
+        requestAnimationFrame(tick);
+      })(0);
+    }
+
+    /* ---- detail card: never scrolls. The photo gives up space first; on very short screens
+       the bullet points, then the tags, step aside so the text and buttons always fit. ---- */
+    function fitCard() {
+      var box = root.querySelector(".explorer__card"), card = box.querySelector(".place-card");
+      if (!card) return;
+      card.classList.remove("fit-1", "fit-2", "fit-3");
+      if (getComputedStyle(box).overflow !== "hidden") return; // stacked phone layout: natural height
+      ["fit-1", "fit-2", "fit-3"].some(function (c) {
+        if (card.scrollHeight <= card.clientHeight + 1) return true;
+        card.classList.add(c);
+        return false;
+      });
+    }
+    var rt;
+    window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(fitCard, 120); });
 
     if (!state.place || !TD.byId(places, state.place)) {
       var first = filtered()[0], d = TD.byId(places, cfg.defaultPlace);
