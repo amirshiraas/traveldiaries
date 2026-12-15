@@ -153,8 +153,8 @@
           '<div class="place-card__body"><span class="place-card__region">' + TD.esc(regions[p.region] || "") + "</span><h3>" + TD.esc(p.name) + "</h3>" +
           '<div class="place-card__tags">' + p.categories.map(function (c) { return '<span class="badge">' + TD.esc(catName(c)) + "</span>"; }).join("") + "</div>" +
           "<p>" + TD.esc(p.summary) + "</p><ul>" + (p.highlights || []).slice(0, 4).map(function (h) { return "<li>" + TD.esc(h) + "</li>"; }).join("") + "</ul>" +
-          '<div class="btn-row"><a class="btn btn--sm" href="destination.html?id=' + p.id + '">Explore ' + TD.esc(p.name) + " " + TD.icon("arrow") + "</a>" +
-          '<a class="btn btn--ghost btn--sm" href="plan-your-trip.html?destination=' + encodeURIComponent(p.name + ", Sri Lanka") + '">Plan a visit</a></div></div></article>'
+          '<div class="btn-row"><a class="btn btn--sm" href="destination?id=' + p.id + '">Explore ' + TD.esc(p.name) + " " + TD.icon("arrow") + "</a>" +
+          '<a class="btn btn--ghost btn--sm" href="plan-your-trip?destination=' + encodeURIComponent(p.name + ", Sri Lanka") + '">Plan a visit</a></div></div></article>'
         : '<article class="place-card"><div class="img-cover">' + TD.img((cat || cats[0]).image, "", {}) + '</div><div class="place-card__body"><h3>' +
           TD.esc(cat ? cat.label : "Explore Sri Lanka") + "</h3><p>" + TD.esc(cat ? cat.text : "Choose an interest above, then select a marker on the map.") + "</p></div></article>";
       panel.innerHTML = head + card + '<div class="place-list" role="group" aria-label="Places">' + list.map(function (x) {

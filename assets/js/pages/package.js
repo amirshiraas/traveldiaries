@@ -1,4 +1,4 @@
-/* Package detail: package.html?id=<id> */
+/* Package detail: package?id=<id> */
 (function () {
   var TD = window.TD, $ = function (id) { return document.getElementById(id); };
   var p = TD.byId(TD.packages, TD.qs("id"));
@@ -6,7 +6,7 @@
 
   if (!p) {
     $("p-title").textContent = "Package not found";
-    $("p-sub").innerHTML = 'This package may have been updated or removed. <a href="packages.html" style="text-decoration:underline">See all current packages</a>.';
+    $("p-sub").innerHTML = 'This package may have been updated or removed. <a href="packages" style="text-decoration:underline">See all current packages</a>.';
     $("p-hero-media").innerHTML = TD.img("assets/images/destinations/phi-phi-longtail", "", { eager: true, sizes: "100vw" });
     $("p-body").hidden = true;
     $("p-related").innerHTML = (TD.packages || []).filter(function (x) { return x.featured; }).slice(0, 3).map(TD.pkgCard).join("");
@@ -17,7 +17,7 @@
   var where = p.type === "inbound" ? "Sri Lanka" : p.destination;
   document.title = p.title + " — " + TD.pkgDuration(p) + " | Travel Diaries";
   var meta = document.querySelector('meta[name="description"]'); if (meta) meta.content = (p.intro || "").slice(0, 155);
-  var canon = document.querySelector('link[rel="canonical"]'); if (canon) canon.href = "https://traveldiaries.lk/package.html?id=" + p.id;
+  var canon = document.querySelector('link[rel="canonical"]'); if (canon) canon.href = "https://traveldiaries.lk/package?id=" + p.id;
   var enquiry = "Hello Travel Diaries! I'm interested in the \"" + p.title + "\" package (" + TD.pkgDuration(p) + "). Could you send me a quotation?";
   if (TD.setWhatsAppMessage) TD.setWhatsAppMessage(enquiry);
 
@@ -83,7 +83,7 @@
   // enquiry card
   $("p-aside").innerHTML = '<div class="enquire-card"><p class="eyebrow" style="color:var(--gold-light);margin-bottom:10px">Enquire for pricing</p><h2>Contact us for a personalised quotation</h2>' +
     "<p>Tell us your preferred dates and number of travellers — we'll tailor this package and send you a quotation.</p>" +
-    '<a class="btn btn--gold" href="plan-your-trip.html?package=' + encodeURIComponent(p.id) + "&destination=" + encodeURIComponent(where) + '">Enquire now</a>' +
+    '<a class="btn btn--gold" href="plan-your-trip?package=' + encodeURIComponent(p.id) + "&destination=" + encodeURIComponent(where) + '">Enquire now</a>' +
     '<a class="btn btn--light" href="' + TD.waLink(enquiry) + '" target="_blank" rel="noopener">' + TD.icon("whatsapp") + " WhatsApp us</a>" +
     "<hr><ul><li>" + TD.icon("moon") + TD.esc(TD.pkgDuration(p)) + "</li><li>" + TD.icon("pin") + TD.esc(where) + "</li><li>" + TD.icon("check") + "Fully customisable</li><li>" + TD.icon("clock") + "24/7 traveller support</li></ul>" +
     '<hr><p class="small" style="margin:0">Call <a href="tel:' + TD.site.phones[0].tel + '" style="color:#fff">' + TD.site.phones[0].label + '</a><br>or email <a href="mailto:' + TD.site.email + '" style="color:#fff">' + TD.site.email + "</a></p></div>";

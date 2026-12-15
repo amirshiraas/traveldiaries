@@ -4,7 +4,7 @@
    "Enquire for pricing" / "Contact us for a personalised quotation".
 
    HOW TO ADD A PACKAGE: copy any block below, give it a unique "id"
-   (lowercase-with-dashes — it becomes the page address package.html?id=...),
+   (lowercase-with-dashes — it becomes the page address package?id=...),
    and fill in the fields. Fields you don't have can be left out.
 
    Fields

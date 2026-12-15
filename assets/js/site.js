@@ -109,15 +109,15 @@
     if (TD.pkgExpired(p)) badges += '<span class="badge badge--muted">Seasonal — ask for new dates</span>';
     var route = (p.route || []).slice(0, 6).join(" · ");
     return '<article class="pkg-card reveal">' +
-      '<a href="package.html?id=' + encodeURIComponent(p.id) + '" class="img-cover" aria-hidden="true" tabindex="-1">' + TD.img(p.image, "", { sizes: "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" }) +
+      '<a href="package?id=' + encodeURIComponent(p.id) + '" class="img-cover" aria-hidden="true" tabindex="-1">' + TD.img(p.image, "", { sizes: "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" }) +
       '<div class="pkg-card__badges">' + badges + "</div></a>" +
       '<div class="pkg-card__body"><div class="pkg-card__meta"><span>' + TD.icon("moon") + TD.esc(TD.pkgDuration(p)) + "</span>" +
       ((p.categories || []).length ? "<span>" + TD.icon("compass") + TD.esc((p.categories || []).map(function (c) { return (cats[c] && cats[c].label.replace(/ (Holidays|Tours|Packages)$/, "")) || c; }).slice(0, 2).join(", ")) + "</span>" : "") +
-      "</div><h3><a href=\"package.html?id=" + encodeURIComponent(p.id) + '">' + TD.esc(p.title) + "</a></h3>" +
+      "</div><h3><a href=\"package?id=" + encodeURIComponent(p.id) + '">' + TD.esc(p.title) + "</a></h3>" +
       (p.subtitle ? '<p class="pkg-card__sub">' + TD.esc(p.subtitle) + "</p>" : "") +
       (route ? '<p class="pkg-card__route">' + TD.esc(route) + "</p>" : "") +
       '<div class="pkg-card__foot"><span class="pkg-card__price"><strong>Enquire for pricing</strong>Personalised quotation</span>' +
-      '<a class="btn btn--ghost btn--sm" href="package.html?id=' + encodeURIComponent(p.id) + '" aria-label="View details: ' + TD.esc(p.title) + '">Details</a></div></div></article>';
+      '<a class="btn btn--ghost btn--sm" href="package?id=' + encodeURIComponent(p.id) + '" aria-label="View details: ' + TD.esc(p.title) + '">Details</a></div></div></article>';
   };
 
   /* Packages that visit a destination (Sri Lanka place or international destination) */
@@ -142,7 +142,7 @@
     return new Date(+p[0], +p[1] - 1, +p[2]).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
   };
   TD.postCard = function (a) {
-    return '<a class="post-card reveal" href="article.html?id=' + encodeURIComponent(a.id) + '"><div class="img-cover">' +
+    return '<a class="post-card reveal" href="article?id=' + encodeURIComponent(a.id) + '"><div class="img-cover">' +
       TD.img(a.image, "", { sizes: "(max-width: 640px) 100vw, 33vw" }) + '</div><div class="post-card__meta"><span>' + TD.esc(a.category) +
       "</span><span>" + a.readMinutes + " min read</span></div><h3>" + TD.esc(a.title) + "</h3><p>" + TD.esc(a.excerpt) + "</p></a>";
   };
@@ -150,12 +150,12 @@
   /* ------------------------------------------------------------ header / footer */
   var NAV = [
     { href: "home", label: "Home", key: "home" },
-    { href: "destinations.html", label: "Destinations", key: "destinations" },
-    { href: "packages.html", label: "Tour Packages", key: "packages" },
-    { href: "visa.html", label: "Visa Assistance", key: "visa" },
-    { href: "services.html", label: "Our Services", key: "services" },
-    { href: "about.html", label: "About Us", key: "about" },
-    { href: "contact.html", label: "Contact Us", key: "contact" }
+    { href: "destinations", label: "Destinations", key: "destinations" },
+    { href: "packages", label: "Tour Packages", key: "packages" },
+    { href: "visa", label: "Visa Assistance", key: "visa" },
+    { href: "services", label: "Our Services", key: "services" },
+    { href: "about", label: "About Us", key: "about" },
+    { href: "contact", label: "Contact Us", key: "contact" }
   ];
   var page = doc.body.getAttribute("data-page") || "";
   var navKey = doc.body.getAttribute("data-nav") || page;
@@ -176,15 +176,15 @@
     mount.outerHTML =
       '<header class="site-header" id="top-header"><div class="container">' + brand() +
       '<nav class="main-nav" aria-label="Main"><ul>' + links + "</ul></nav>" +
-      '<div class="header-cta"><a class="btn btn--sm" href="plan-your-trip.html">Plan Your Trip</a>' +
+      '<div class="header-cta"><a class="btn btn--sm" href="plan-your-trip">Plan Your Trip</a>' +
       '<button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><span></span></button></div>' +
       "</div></header>" +
       '<div class="mobile-nav" id="mobile-nav" role="dialog" aria-modal="true" aria-label="Menu" hidden>' +
       '<div class="mobile-nav__top">' + brand(true) + '<button class="mobile-nav__close" type="button" aria-label="Close menu">' + TD.icon("x") + "</button></div>" +
-      '<nav aria-label="Mobile"><ul>' + links + '<li><a href="sri-lanka.html"' + (navKey === "sri-lanka" ? ' aria-current="page"' : "") + '>Discover Sri Lanka</a></li><li><a href="journal.html"' + (navKey === "journal" ? ' aria-current="page"' : "") + ">Travel Journal</a></li></ul></nav>" +
+      '<nav aria-label="Mobile"><ul>' + links + '<li><a href="sri-lanka"' + (navKey === "sri-lanka" ? ' aria-current="page"' : "") + '>Discover Sri Lanka</a></li><li><a href="journal"' + (navKey === "journal" ? ' aria-current="page"' : "") + ">Travel Journal</a></li></ul></nav>" +
       '<div class="mobile-nav__foot"><a href="mailto:' + S.email + '">' + S.email + "</a>" +
       (S.phones || []).slice(0, 2).map(function (p) { return '<a href="tel:' + p.tel + '">' + p.label + "</a>"; }).join("") +
-      '<a class="btn btn--gold" href="plan-your-trip.html">Plan Your Trip</a></div></div>';
+      '<a class="btn btn--gold" href="plan-your-trip">Plan Your Trip</a></div></div>';
   }
 
   function renderFooter() {
@@ -196,11 +196,11 @@
     var services = (TD.services || [
       { id: "flights", title: "Flight Bookings" }, { id: "holidays", title: "Holiday Packages" }, { id: "transfers", title: "Airport Transfers" },
       { id: "hotels", title: "Hotel Reservations" }, { id: "visa", title: "Visa Assistance" }, { id: "corporate", title: "Corporate Travel" }
-    ]).map(function (s) { return '<li><a href="' + (s.id === "visa" ? "visa.html" : "services.html#" + s.id) + '">' + TD.esc(s.title) + "</a></li>"; }).join("");
+    ]).map(function (s) { return '<li><a href="' + (s.id === "visa" ? "visa" : "services#" + s.id) + '">' + TD.esc(s.title) + "</a></li>"; }).join("");
     mount.outerHTML =
       '<footer class="site-footer"><div class="container"><div class="footer-grid">' +
       '<div class="footer-brand">' + brand(true) + '<p class="footer-tagline">' + TD.esc(S.tagline) + "</p><p>" + TD.esc(S.description) + '</p><div class="socials">' + social + "</div></div>" +
-      '<div><h3>Explore</h3><ul><li><a href="sri-lanka.html">Discover Sri Lanka</a></li><li><a href="destinations.html">Destinations</a></li><li><a href="packages.html">Tour Packages</a></li><li><a href="journal.html">Travel Journal</a></li><li><a href="plan-your-trip.html">Plan Your Trip</a></li><li><a href="about.html">About Us</a></li></ul></div>' +
+      '<div><h3>Explore</h3><ul><li><a href="sri-lanka">Discover Sri Lanka</a></li><li><a href="destinations">Destinations</a></li><li><a href="packages">Tour Packages</a></li><li><a href="journal">Travel Journal</a></li><li><a href="plan-your-trip">Plan Your Trip</a></li><li><a href="about">About Us</a></li></ul></div>' +
       "<div><h3>Services</h3><ul>" + services + "</ul></div>" +
       '<div><h3>Contact</h3><ul class="footer-contact">' +
       "<li>" + TD.icon("pin") + '<a href="' + S.mapUrl + '" target="_blank" rel="noopener">' + TD.esc(S.address) + "</a></li>" +
@@ -208,7 +208,7 @@
       "<li>" + TD.icon("mail") + '<a href="mailto:' + S.email + '">' + S.email + "</a></li>" +
       "<li>" + TD.icon("clock") + "<span>24/7 support for travellers</span></li></ul></div>" +
       "</div>" +
-      '<div class="footer-bottom"><span>© ' + new Date().getFullYear() + " " + TD.esc(S.legalName) + '. All rights reserved.</span><nav aria-label="Footer"><a href="credits.html">Photo &amp; video credits</a><a href="sitemap.xml">Sitemap</a><a href="contact.html">Contact</a></nav></div>' +
+      '<div class="footer-bottom"><span>© ' + new Date().getFullYear() + " " + TD.esc(S.legalName) + '. All rights reserved.</span><nav aria-label="Footer"><a href="credits">Photo &amp; video credits</a><a href="sitemap.xml">Sitemap</a><a href="contact">Contact</a></nav></div>' +
       "</div></footer>";
   }
 
@@ -438,7 +438,7 @@
     return lines;
   }
   function initForms() {
-    // prefill from the address bar, e.g. plan-your-trip.html?package=best-of-dubai
+    // prefill from the address bar, e.g. plan-your-trip?package=best-of-dubai
     var params = new URLSearchParams(location.search);
     params.forEach(function (val, key) {
       doc.querySelectorAll('form [data-prefill="' + key + '"]').forEach(function (el) {
@@ -500,6 +500,12 @@
           : "WhatsApp has opened with your enquiry ready to send — just tap send. If it didn't open, <a href=\"" + href + "\" target=\"_blank\" rel=\"noopener\">click here</a> or email us at <a href=\"" + TD.mailLink(subject, text) + "\">" + S.email + "</a>.";
       });
     });
+  }
+
+  /* ------------------------------------------------------------ clean URLs
+     Old links such as /packages.html still work; show them as /packages in the address bar. */
+  if (/\/[\w-]+\.html$/.test(location.pathname) && !/\/(index|404)\.html$/.test(location.pathname) && history.replaceState) {
+    try { history.replaceState(history.state, "", location.pathname.replace(/\.html$/, "") + location.search + location.hash); } catch (e) { /* file:// preview */ }
   }
 
   /* ------------------------------------------------------------ boot */

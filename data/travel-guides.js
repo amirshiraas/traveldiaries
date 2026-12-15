@@ -1,7 +1,7 @@
 /* ==========================================================================
-   TRAVEL JOURNAL — guides and stories shown on journal.html / article.html
+   TRAVEL JOURNAL — guides and stories shown on journal / article
    Add an article by copying an object below. Fields:
-     id (used in article.html?id=...), title, excerpt, category, date (YYYY-MM-DD),
+     id (used in article?id=...), title, excerpt, category, date (YYYY-MM-DD),
      readMinutes, image (path without -lg/-md suffix), body: array of blocks
        { h: "Heading" } | { p: "Paragraph" } | { list: ["...", "..."] } | { tip: "..." }
      related: { packages: [ids], destinations: [ids] }

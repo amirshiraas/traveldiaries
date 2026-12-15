@@ -6,7 +6,7 @@
   var ctx = document.getElementById("plan-context");
   if (p) {
     ctx.innerHTML = '<div class="notice notice--forest">' + TD.icon("suitcase") + '<div>You\'re enquiring about <strong>' + TD.esc(p.title) + "</strong> (" + TD.esc(TD.pkgDuration(p)) +
-      '). <a href="package.html?id=' + encodeURIComponent(p.id) + '" style="text-decoration:underline">View package</a></div></div>';
+      '). <a href="package?id=' + encodeURIComponent(p.id) + '" style="text-decoration:underline">View package</a></div></div>';
     document.addEventListener("DOMContentLoaded", function () { var h = document.querySelector('[name="package"]'); if (h) h.value = p.title + " (" + TD.pkgDuration(p) + ")"; });
   } else if (it) {
     ctx.innerHTML = '<div class="notice notice--forest">' + TD.icon("route") + "<div>You're planning around our sample route <strong>" + TD.esc(it) + "</strong>.</div></div>";

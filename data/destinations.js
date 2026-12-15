@@ -5,7 +5,7 @@
                         coordinates in decimal degrees — the map positions markers
                         from these automatically)
    - TD.worldDestinations: international destinations
-   Page address for each: destination.html?id=<id>
+   Page address for each: destination?id=<id>
    Images: path WITHOUT "-lg.webp" / "-md.webp".
    ========================================================================== */
 window.TD = window.TD || {};

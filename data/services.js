@@ -55,7 +55,7 @@ TD.services = [
     points: ["Document checklists", "Form-filling support", "Application submission guidance", "Status follow-up"],
     image: "assets/images/services/travel-documents",
     icon: "passport",
-    link: "visa.html"
+    link: "visa"
   },
   {
     id: "corporate",

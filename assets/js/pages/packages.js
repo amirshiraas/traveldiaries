@@ -1,4 +1,4 @@
-/* Packages list with filters: packages.html?type=inbound|outbound&category=<id>&q=<text> */
+/* Packages list with filters: packages?type=inbound|outbound&category=<id>&q=<text> */
 (function () {
   var TD = window.TD, $ = function (id) { return document.getElementById(id); };
   var all = (TD.packages || []).slice();

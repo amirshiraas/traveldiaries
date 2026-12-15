@@ -8,7 +8,7 @@
       '<div class="img-cover">' + TD.img(s.image, "", { sizes: "(max-width: 640px) 100vw, 33vw" }) + "</div>" +
       '<div class="service-card__body"><span class="service-card__icon">' + TD.icon(s.icon) + "</span>" +
       "<h3>" + TD.esc(s.title) + "</h3><p>" + TD.esc(s.short) + "</p>" +
-      '<a class="link-arrow" href="' + (s.id === "visa" ? "visa.html" : "services.html#" + s.id) + '">Learn more<span class="sr-only"> about ' + TD.esc(s.title) + "</span> " + TD.icon("arrow") + "</a></div></article>";
+      '<a class="link-arrow" href="' + (s.id === "visa" ? "visa" : "services#" + s.id) + '">Learn more<span class="sr-only"> about ' + TD.esc(s.title) + "</span> " + TD.icon("arrow") + "</a></div></article>";
   }).join("");
 
   // Marquee of place names
@@ -17,13 +17,13 @@
   $("home-marquee").innerHTML = track + track;
 
   // Featured destinations: Sri Lanka first, then international
-  var SL = { id: "sri-lanka", name: "Sri Lanka", href: "sri-lanka.html", tag: "Our island home", image: "assets/images/sri-lanka/nine-arch-bridge-ella",
+  var SL = { id: "sri-lanka", name: "Sri Lanka", href: "sri-lanka", tag: "Our island home", image: "assets/images/sri-lanka/nine-arch-bridge-ella",
     summary: "Golden beaches, misty mountains, ancient kingdoms and extraordinary wildlife — all on one island." };
   var picks = ["maldives", "thailand", "vietnam", "singapore", "dubai", "azerbaijan"].map(function (id) { return TD.byId(TD.worldDestinations, id); }).filter(Boolean);
   var tiles = [SL].concat(picks).slice(0, 7);
   $("home-destinations").innerHTML = tiles.map(function (d, i) {
     var wide = i === 0 || i === 5;
-    return '<a class="dest-tile reveal' + (wide ? " dest-tile--wide" : "") + '" style="--delay:' + (i % 3) * 0.08 + 's" href="' + (d.href || "destination.html?id=" + d.id) + '">' +
+    return '<a class="dest-tile reveal' + (wide ? " dest-tile--wide" : "") + '" style="--delay:' + (i % 3) * 0.08 + 's" href="' + (d.href || "destination?id=" + d.id) + '">' +
       TD.img(d.image, d.imageAlt || d.name, { sizes: wide ? "(max-width: 1024px) 100vw, 66vw" : "(max-width: 640px) 100vw, 33vw" }) +
       '<span class="dest-tile__arrow">' + TD.icon("arrow-ur") + "</span>" +
       '<div class="dest-tile__body"><span class="dest-tile__tag">' + TD.esc(d.tag || d.region) + "</span><h3>" + TD.esc(d.name) + "</h3><p>" + TD.esc(d.summary) + "</p></div></a>";

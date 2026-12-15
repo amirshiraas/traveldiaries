@@ -1,5 +1,5 @@
 /* ==========================================================================
-   SRI LANKA GUIDE — content for sri-lanka.html
+   SRI LANKA GUIDE — content for sri-lanka
    Facts are drawn from official sources (UNESCO World Heritage Centre,
    Sri Lanka Tourism). See docs/RESEARCH-SOURCES.md for references.
    Sample itineraries are inspirational routes, not fixed packages.
