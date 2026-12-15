@@ -42,7 +42,8 @@
       '<div class="map-legend"><i></i><span>' + TD.esc(d.name) + " · " + TD.esc(regionName) + "</span></div></div>" +
       '<p class="center small muted" style="margin-top:16px"><a class="link-arrow" href="destinations?place=' + d.id + '#explorer">Open the interactive map ' + TD.icon("arrow") + "</a></p>";
   } else {
-    $("d-tags").innerHTML = "";
+    var wLabel = function (c) { var x = TD.byId(TD.worldCategories || [], c); return x ? x.label : c; };
+    $("d-tags").innerHTML = (d.categories || []).map(function (c) { return '<a class="badge" href="destinations?wi=' + c + "&wp=" + d.id + '#world">' + TD.esc(wLabel(c)) + "</a>"; }).join("");
     var visa = (TD.visas || []).filter(function (v) { return v.status === "available" && (d.name.indexOf(v.country) > -1 || (v.country === "UAE" && d.id === "dubai")); })[0];
     $("d-aside").innerHTML = '<div class="enquire-card" style="position:static"><h2>Plan your ' + TD.esc(d.name) + " holiday</h2><p>Flights, hotels, transfers and sightseeing arranged by our team, with a personalised quotation.</p>" +
       '<ul><li>' + TD.icon("plane") + "Flight bookings</li><li>" + TD.icon("bed") + "Hotel reservations</li><li>" + TD.icon("car") + "Airport transfers</li><li>" + TD.icon("passport") + "Visa assistance" + (visa ? "" : " — ask us") + "</li></ul><hr>" +
