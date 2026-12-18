@@ -890,3 +890,13 @@ fieldset.field { border: 0; padding: 0; margin: 0; }
 @keyframes introLoad { to { transform: scaleX(.86); } }
 @keyframes introGlow { 0% { filter: none; transform: none; } 45% { filter: drop-shadow(0 0 14px rgba(214,189,136,.55)); transform: scale(1.035); } 100% { filter: drop-shadow(0 0 4px rgba(214,189,136,.15)); transform: none; } }
 @keyframes introFailsafe { to { opacity: 0; visibility: hidden; pointer-events: none; } }
+
+/* AAA Digital Labs credit (new block at the very bottom of the footer) */
+.aaa-credit { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 16px; margin-top: 16px; font-size: 13px; line-height: 1.4; text-align: center; }
+.aaa-credit a { display: inline-flex; align-items: center; gap: 8px; opacity: .75; transition: opacity .2s; }
+.aaa-credit a:hover, .aaa-credit a:focus-visible { opacity: 1; }
+.aaa-credit__brand span { font-weight: 600; }
+.aaa-credit__logo { display: block; height: 16px; width: auto; aspect-ratio: 313 / 114; }
+.aaa-credit__icons { display: inline-flex; align-items: center; gap: 14px; }
+.aaa-credit__icons svg { display: block; width: 16px; height: 16px; }
+@media (max-width: 760px) { .aaa-credit { padding-bottom: 72px; } } /* keeps the credit clear of the floating WhatsApp button */

@@ -210,6 +210,27 @@
       "</div>" +
       '<div class="footer-bottom"><span>© ' + new Date().getFullYear() + " " + TD.esc(S.legalName) + '. All rights reserved.</span><nav aria-label="Footer"><a href="credits">Photo &amp; video credits</a><a href="sitemap.xml">Sitemap</a><a href="contact">Contact</a></nav></div>' +
       "</div></footer>";
+    appendAaaCredit();
+  }
+
+  /* ------------------------------------------------------------ AAA Digital Labs credit (added after the existing footer content) */
+  var AAA_INSTAGRAM = "https://www.instagram.com/aaadigital.labs";
+  var AAA_FACEBOOK = "https://www.facebook.com/share/1JWTVLeErs/?mibextid=wwXIfr";
+  var AAA_LOGO_PATH = "M0 113.5C0 112.9 55.5 8.9 58.1 4.6L59.8 1.8 L61.3 4.1C62.7 6.4 78.8 35.8 93.9 63.8C100.9 76.8 101 77.1 99.5 80C97.5 83.8 95.9 84.6 88 85.4C66 87.8 30.9 98.9 6.3 111.4C1 114.1 -0 114.4 0 113.5ZM88 108C89.6 105.3 95.7 94.8 101.6 84.8C115.1 61.8 142.4 15.6 147.6 7.1C149.7 3.6 151.9 0.8 152.5 0.8C153.3 0.8 187.9 61.5 188 63.2C188 64 184.4 64.7 174.9 65.5L168.3 66.1 L160.3 51.3C155.9 43.2 151.9 36.5 151.5 36.5C150.5 36.5 125.6 79 126.3 79.6C126.5 79.8 131.8 78.7 138.1 77C153.7 72.9 170.5 70.2 184.8 69.4L196.8 68.7 L201 61.1C223.7 20.3 235.4 0 236 0.7C236.9 1.7 270.6 63.3 274.9 71.9C276.7 75.3 277.9 78.4 277.7 78.6C277.5 78.9 274.2 77.9 270.4 76.6C266.6 75.2 261.6 73.6 259.3 73C255.1 72 255 71.8 245.4 54.4C237.5 40 235.5 37.1 234.5 38.2C232.8 39.9 218 67.3 218 68.6C218 69.1 222.2 70.1 227.3 70.8C248.3 73.4 272.9 81.8 288.6 91.5C296 96.1 313.5 110.8 312.7 111.7C312.4 111.9 309.6 110.6 306.6 108.6C278.1 90.4 248.7 82.3 207.5 81.3C155.4 80 125.9 86.7 95.9 106.6C90.6 110.1 86 113 85.7 113C85.3 113 86.4 110.8 88 108ZM49.5 80.6C55 79.3 62.4 77.6 66 77.1C69.6 76.5 74 75.7 75.8 75.4L79.1 74.9 L69.8 56.9C64.7 47.1 60.3 39 59.9 39C58.8 39 36 81.6 36 83.5C36 83.9 36.8 83.9 37.8 83.6C38.7 83.3 44 82 49.5 80.6Z";
+  function appendAaaCredit() {
+    var box = doc.querySelector(".site-footer > .container");
+    if (!box || box.querySelector(".aaa-credit")) return;
+    var ext = ' target="_blank" rel="noopener noreferrer"';
+    var logo = '<svg class="aaa-credit__logo" aria-hidden="true" focusable="false" viewBox="0 0 313 114"><path fill="currentColor" fill-rule="evenodd" d="' + AAA_LOGO_PATH + '"/></svg>';
+    var ig = '<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg>';
+    var fb = '<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>';
+    box.insertAdjacentHTML("beforeend",
+      '<div class="aaa-credit">' +
+      '<a class="aaa-credit__brand" href="' + AAA_INSTAGRAM + '"' + ext + ">" + logo + "<span>AAA Digital Labs</span></a>" +
+      '<span class="aaa-credit__icons">' +
+      '<a href="' + AAA_INSTAGRAM + '"' + ext + ' aria-label="AAA Digital Labs on Instagram">' + ig + "</a>" +
+      '<a href="' + AAA_FACEBOOK + '"' + ext + ' aria-label="AAA Digital Labs on Facebook">' + fb + "</a>" +
+      "</span></div>");
   }
 
   function renderWhatsApp() {
