@@ -226,6 +226,7 @@
     var fb = '<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>';
     box.insertAdjacentHTML("beforeend",
       '<div class="aaa-credit">' +
+      '<span class="aaa-credit__by">Designed &amp; developed by</span>' +
       '<a class="aaa-credit__brand" href="' + AAA_INSTAGRAM + '"' + ext + ">" + logo + "<span>AAA Digital Labs</span></a>" +
       '<span class="aaa-credit__icons">' +
       '<a href="' + AAA_INSTAGRAM + '"' + ext + ' aria-label="AAA Digital Labs on Instagram">' + ig + "</a>" +
